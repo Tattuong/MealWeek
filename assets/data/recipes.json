@@ -1,0 +1,7322 @@
+[
+  {
+    "id": "r001",
+    "name": "Phở bò",
+    "nameEn": "Beef Pho",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 25,
+    "cookMinutes": 17,
+    "servings": 2,
+    "calories": 245,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r002",
+    "name": "Bánh mì trứng",
+    "nameEn": "Egg Banh Mi",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 41,
+    "cookMinutes": 20,
+    "servings": 4,
+    "calories": 269,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r003",
+    "name": "Cháo yến mạch",
+    "nameEn": "Oatmeal Porridge",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 32,
+    "cookMinutes": 35,
+    "servings": 1,
+    "calories": 263,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r004",
+    "name": "Bún bò Huế",
+    "nameEn": "Hue Beef Noodle Soup",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 28,
+    "cookMinutes": 25,
+    "servings": 2,
+    "calories": 557,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r005",
+    "name": "Xôi xéo",
+    "nameEn": "Savory Sticky Rice",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 35,
+    "cookMinutes": 19,
+    "servings": 4,
+    "calories": 342,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r006",
+    "name": "Phở bò biến tấu 6",
+    "nameEn": "Beef Pho variation 6",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 32,
+    "cookMinutes": 20,
+    "servings": 4,
+    "calories": 200,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r007",
+    "name": "Bánh mì trứng biến tấu 7",
+    "nameEn": "Egg Banh Mi variation 7",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 50,
+    "cookMinutes": 30,
+    "servings": 1,
+    "calories": 461,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r008",
+    "name": "Cháo yến mạch biến tấu 8",
+    "nameEn": "Oatmeal Porridge variation 8",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 16,
+    "cookMinutes": 33,
+    "servings": 2,
+    "calories": 469,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r009",
+    "name": "Bún bò Huế biến tấu 9",
+    "nameEn": "Hue Beef Noodle Soup variation 9",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 20,
+    "cookMinutes": 36,
+    "servings": 1,
+    "calories": 275,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r010",
+    "name": "Xôi xéo biến tấu 10",
+    "nameEn": "Savory Sticky Rice variation 10",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 59,
+    "cookMinutes": 32,
+    "servings": 1,
+    "calories": 592,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r011",
+    "name": "Phở bò biến tấu 11",
+    "nameEn": "Beef Pho variation 11",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 35,
+    "cookMinutes": 38,
+    "servings": 3,
+    "calories": 225,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r012",
+    "name": "Bánh mì trứng biến tấu 12",
+    "nameEn": "Egg Banh Mi variation 12",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 36,
+    "cookMinutes": 16,
+    "servings": 1,
+    "calories": 234,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r013",
+    "name": "Cháo yến mạch biến tấu 13",
+    "nameEn": "Oatmeal Porridge variation 13",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 17,
+    "cookMinutes": 32,
+    "servings": 2,
+    "calories": 311,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r014",
+    "name": "Bún bò Huế biến tấu 14",
+    "nameEn": "Hue Beef Noodle Soup variation 14",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 16,
+    "cookMinutes": 31,
+    "servings": 2,
+    "calories": 377,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r015",
+    "name": "Xôi xéo biến tấu 15",
+    "nameEn": "Savory Sticky Rice variation 15",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 44,
+    "cookMinutes": 43,
+    "servings": 3,
+    "calories": 191,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r016",
+    "name": "Phở bò biến tấu 16",
+    "nameEn": "Beef Pho variation 16",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 15,
+    "cookMinutes": 28,
+    "servings": 2,
+    "calories": 519,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r017",
+    "name": "Bánh mì trứng biến tấu 17",
+    "nameEn": "Egg Banh Mi variation 17",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 49,
+    "cookMinutes": 24,
+    "servings": 4,
+    "calories": 313,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r018",
+    "name": "Cháo yến mạch biến tấu 18",
+    "nameEn": "Oatmeal Porridge variation 18",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 55,
+    "cookMinutes": 43,
+    "servings": 1,
+    "calories": 186,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r019",
+    "name": "Bún bò Huế biến tấu 19",
+    "nameEn": "Hue Beef Noodle Soup variation 19",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 37,
+    "cookMinutes": 26,
+    "servings": 1,
+    "calories": 341,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r020",
+    "name": "Xôi xéo biến tấu 20",
+    "nameEn": "Savory Sticky Rice variation 20",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 22,
+    "cookMinutes": 30,
+    "servings": 4,
+    "calories": 279,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r021",
+    "name": "Phở bò biến tấu 21",
+    "nameEn": "Beef Pho variation 21",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 25,
+    "cookMinutes": 24,
+    "servings": 2,
+    "calories": 392,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r022",
+    "name": "Bánh mì trứng biến tấu 22",
+    "nameEn": "Egg Banh Mi variation 22",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 57,
+    "cookMinutes": 17,
+    "servings": 3,
+    "calories": 520,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r023",
+    "name": "Cháo yến mạch biến tấu 23",
+    "nameEn": "Oatmeal Porridge variation 23",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 38,
+    "cookMinutes": 28,
+    "servings": 3,
+    "calories": 297,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r024",
+    "name": "Bún bò Huế biến tấu 24",
+    "nameEn": "Hue Beef Noodle Soup variation 24",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 25,
+    "cookMinutes": 26,
+    "servings": 2,
+    "calories": 359,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r025",
+    "name": "Xôi xéo biến tấu 25",
+    "nameEn": "Savory Sticky Rice variation 25",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 13,
+    "cookMinutes": 18,
+    "servings": 3,
+    "calories": 357,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r026",
+    "name": "Phở bò biến tấu 26",
+    "nameEn": "Beef Pho variation 26",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 33,
+    "cookMinutes": 25,
+    "servings": 2,
+    "calories": 230,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r027",
+    "name": "Bánh mì trứng biến tấu 27",
+    "nameEn": "Egg Banh Mi variation 27",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 33,
+    "cookMinutes": 35,
+    "servings": 3,
+    "calories": 460,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r028",
+    "name": "Cháo yến mạch biến tấu 28",
+    "nameEn": "Oatmeal Porridge variation 28",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 45,
+    "cookMinutes": 42,
+    "servings": 2,
+    "calories": 310,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r029",
+    "name": "Bún bò Huế biến tấu 29",
+    "nameEn": "Hue Beef Noodle Soup variation 29",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 41,
+    "cookMinutes": 33,
+    "servings": 1,
+    "calories": 276,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r030",
+    "name": "Xôi xéo biến tấu 30",
+    "nameEn": "Savory Sticky Rice variation 30",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "servings": 2,
+    "calories": 536,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r031",
+    "name": "Phở bò biến tấu 31",
+    "nameEn": "Beef Pho variation 31",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 39,
+    "cookMinutes": 29,
+    "servings": 3,
+    "calories": 235,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r032",
+    "name": "Bánh mì trứng biến tấu 32",
+    "nameEn": "Egg Banh Mi variation 32",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 41,
+    "cookMinutes": 28,
+    "servings": 2,
+    "calories": 371,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r033",
+    "name": "Cháo yến mạch biến tấu 33",
+    "nameEn": "Oatmeal Porridge variation 33",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 48,
+    "cookMinutes": 39,
+    "servings": 2,
+    "calories": 209,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r034",
+    "name": "Bún bò Huế biến tấu 34",
+    "nameEn": "Hue Beef Noodle Soup variation 34",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 55,
+    "cookMinutes": 6,
+    "servings": 2,
+    "calories": 515,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r035",
+    "name": "Xôi xéo biến tấu 35",
+    "nameEn": "Savory Sticky Rice variation 35",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 30,
+    "cookMinutes": 36,
+    "servings": 1,
+    "calories": 473,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r036",
+    "name": "Phở bò biến tấu 36",
+    "nameEn": "Beef Pho variation 36",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 55,
+    "cookMinutes": 45,
+    "servings": 4,
+    "calories": 596,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r037",
+    "name": "Bánh mì trứng biến tấu 37",
+    "nameEn": "Egg Banh Mi variation 37",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 38,
+    "cookMinutes": 27,
+    "servings": 2,
+    "calories": 537,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r038",
+    "name": "Cháo yến mạch biến tấu 38",
+    "nameEn": "Oatmeal Porridge variation 38",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 42,
+    "cookMinutes": 22,
+    "servings": 1,
+    "calories": 201,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r039",
+    "name": "Bún bò Huế biến tấu 39",
+    "nameEn": "Hue Beef Noodle Soup variation 39",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 49,
+    "cookMinutes": 13,
+    "servings": 3,
+    "calories": 550,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r040",
+    "name": "Xôi xéo biến tấu 40",
+    "nameEn": "Savory Sticky Rice variation 40",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 23,
+    "cookMinutes": 22,
+    "servings": 4,
+    "calories": 618,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r041",
+    "name": "Phở bò biến tấu 41",
+    "nameEn": "Beef Pho variation 41",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 26,
+    "cookMinutes": 8,
+    "servings": 3,
+    "calories": 491,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r042",
+    "name": "Bánh mì trứng biến tấu 42",
+    "nameEn": "Egg Banh Mi variation 42",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 33,
+    "cookMinutes": 39,
+    "servings": 1,
+    "calories": 231,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r043",
+    "name": "Cháo yến mạch biến tấu 43",
+    "nameEn": "Oatmeal Porridge variation 43",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 49,
+    "cookMinutes": 32,
+    "servings": 4,
+    "calories": 289,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r044",
+    "name": "Bún bò Huế biến tấu 44",
+    "nameEn": "Hue Beef Noodle Soup variation 44",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 10,
+    "cookMinutes": 21,
+    "servings": 1,
+    "calories": 391,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r045",
+    "name": "Xôi xéo biến tấu 45",
+    "nameEn": "Savory Sticky Rice variation 45",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 13,
+    "cookMinutes": 15,
+    "servings": 1,
+    "calories": 308,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r046",
+    "name": "Phở bò biến tấu 46",
+    "nameEn": "Beef Pho variation 46",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 57,
+    "cookMinutes": 30,
+    "servings": 3,
+    "calories": 291,
+    "ingredients": [
+      "Bò 200g",
+      "Bánh phở 300g",
+      "Hành tây",
+      "Giá",
+      "Rau thơm",
+      "Nước dùng"
+    ],
+    "ingredientsEn": [
+      "Beef 200g",
+      "Rice noodles 300g",
+      "Onion",
+      "Bean sprouts",
+      "Fresh herbs",
+      "Broth"
+    ],
+    "steps": [
+      "Luộc nước dùng",
+      "Trang trí rau"
+    ],
+    "stepsEn": [
+      "Simmer the broth",
+      "Garnish with herbs"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r047",
+    "name": "Bánh mì trứng biến tấu 47",
+    "nameEn": "Egg Banh Mi variation 47",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 48,
+    "cookMinutes": 36,
+    "servings": 1,
+    "calories": 392,
+    "ingredients": [
+      "Bánh mì",
+      "Trứng gà 2 quả",
+      "Dầu ăn",
+      "Hành lá"
+    ],
+    "ingredientsEn": [
+      "Baguette",
+      "2 eggs",
+      "Cooking oil",
+      "Scallions"
+    ],
+    "steps": [
+      "Chiên trứng",
+      "Cho vào bánh"
+    ],
+    "stepsEn": [
+      "Fry the eggs",
+      "Assemble the sandwich"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r048",
+    "name": "Cháo yến mạch biến tấu 48",
+    "nameEn": "Oatmeal Porridge variation 48",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 19,
+    "cookMinutes": 38,
+    "servings": 2,
+    "calories": 511,
+    "ingredients": [
+      "Yến mạch 80g",
+      "Sữa tươi",
+      "Chuối",
+      "Mật ong"
+    ],
+    "ingredientsEn": [
+      "Oats 80g",
+      "Milk",
+      "Banana",
+      "Honey"
+    ],
+    "steps": [
+      "Nấu cháo",
+      "Thêm topping"
+    ],
+    "stepsEn": [
+      "Cook the porridge",
+      "Add toppings"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r049",
+    "name": "Bún bò Huế biến tấu 49",
+    "nameEn": "Hue Beef Noodle Soup variation 49",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 21,
+    "cookMinutes": 21,
+    "servings": 2,
+    "calories": 597,
+    "ingredients": [
+      "Bún tươi",
+      "Thịt bò",
+      "Chả cua",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Fresh noodles",
+      "Beef",
+      "Crab cake",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước lèo",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Garnish and serve"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r050",
+    "name": "Xôi xéo biến tấu 50",
+    "nameEn": "Savory Sticky Rice variation 50",
+    "category": "breakfast",
+    "categoryVi": "Bữa sáng",
+    "emoji": "🍳",
+    "prepMinutes": 39,
+    "cookMinutes": 16,
+    "servings": 4,
+    "calories": 231,
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành thì",
+      "Hành phi"
+    ],
+    "ingredientsEn": [
+      "Glutinous rice",
+      "Mung beans",
+      "Shallots",
+      "Fried shallots"
+    ],
+    "steps": [
+      "Nấu xôi",
+      "Rang đậu"
+    ],
+    "stepsEn": [
+      "Steam the rice",
+      "Roast the beans"
+    ],
+    "tags": [
+      "breakfast",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r051",
+    "name": "Cơm gà Hội An",
+    "nameEn": "Hoi An Chicken Rice",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 45,
+    "cookMinutes": 27,
+    "servings": 1,
+    "calories": 600,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r052",
+    "name": "Bún chả",
+    "nameEn": "Bun Cha",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 29,
+    "cookMinutes": 7,
+    "servings": 4,
+    "calories": 181,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r053",
+    "name": "Cá kho tộ",
+    "nameEn": "Caramelized Fish in Clay Pot",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 56,
+    "cookMinutes": 34,
+    "servings": 3,
+    "calories": 295,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r054",
+    "name": "Gỏi cuốn tôm",
+    "nameEn": "Shrimp Spring Rolls",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 38,
+    "cookMinutes": 31,
+    "servings": 3,
+    "calories": 427,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r055",
+    "name": "Mì Quảng",
+    "nameEn": "Mi Quang Noodles",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 55,
+    "cookMinutes": 34,
+    "servings": 4,
+    "calories": 255,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r056",
+    "name": "Cơm gà Hội An biến tấu 6",
+    "nameEn": "Hoi An Chicken Rice variation 6",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 45,
+    "cookMinutes": 19,
+    "servings": 2,
+    "calories": 370,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r057",
+    "name": "Bún chả biến tấu 7",
+    "nameEn": "Bun Cha variation 7",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 59,
+    "cookMinutes": 11,
+    "servings": 2,
+    "calories": 473,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r058",
+    "name": "Cá kho tộ biến tấu 8",
+    "nameEn": "Caramelized Fish in Clay Pot variation 8",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 27,
+    "cookMinutes": 30,
+    "servings": 4,
+    "calories": 474,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r059",
+    "name": "Gỏi cuốn tôm biến tấu 9",
+    "nameEn": "Shrimp Spring Rolls variation 9",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 38,
+    "cookMinutes": 38,
+    "servings": 1,
+    "calories": 595,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r060",
+    "name": "Mì Quảng biến tấu 10",
+    "nameEn": "Mi Quang Noodles variation 10",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 53,
+    "cookMinutes": 25,
+    "servings": 4,
+    "calories": 645,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r061",
+    "name": "Cơm gà Hội An biến tấu 11",
+    "nameEn": "Hoi An Chicken Rice variation 11",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 11,
+    "cookMinutes": 45,
+    "servings": 3,
+    "calories": 581,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r062",
+    "name": "Bún chả biến tấu 12",
+    "nameEn": "Bun Cha variation 12",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 24,
+    "cookMinutes": 12,
+    "servings": 2,
+    "calories": 551,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r063",
+    "name": "Cá kho tộ biến tấu 13",
+    "nameEn": "Caramelized Fish in Clay Pot variation 13",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 35,
+    "cookMinutes": 45,
+    "servings": 3,
+    "calories": 618,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r064",
+    "name": "Gỏi cuốn tôm biến tấu 14",
+    "nameEn": "Shrimp Spring Rolls variation 14",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 37,
+    "cookMinutes": 8,
+    "servings": 4,
+    "calories": 233,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r065",
+    "name": "Mì Quảng biến tấu 15",
+    "nameEn": "Mi Quang Noodles variation 15",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 27,
+    "cookMinutes": 24,
+    "servings": 1,
+    "calories": 518,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r066",
+    "name": "Cơm gà Hội An biến tấu 16",
+    "nameEn": "Hoi An Chicken Rice variation 16",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 14,
+    "cookMinutes": 17,
+    "servings": 4,
+    "calories": 192,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r067",
+    "name": "Bún chả biến tấu 17",
+    "nameEn": "Bun Cha variation 17",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 10,
+    "cookMinutes": 29,
+    "servings": 4,
+    "calories": 276,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r068",
+    "name": "Cá kho tộ biến tấu 18",
+    "nameEn": "Caramelized Fish in Clay Pot variation 18",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 12,
+    "cookMinutes": 26,
+    "servings": 4,
+    "calories": 429,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r069",
+    "name": "Gỏi cuốn tôm biến tấu 19",
+    "nameEn": "Shrimp Spring Rolls variation 19",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 58,
+    "cookMinutes": 32,
+    "servings": 2,
+    "calories": 350,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r070",
+    "name": "Mì Quảng biến tấu 20",
+    "nameEn": "Mi Quang Noodles variation 20",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 47,
+    "cookMinutes": 30,
+    "servings": 3,
+    "calories": 494,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r071",
+    "name": "Cơm gà Hội An biến tấu 21",
+    "nameEn": "Hoi An Chicken Rice variation 21",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 25,
+    "cookMinutes": 40,
+    "servings": 1,
+    "calories": 533,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r072",
+    "name": "Bún chả biến tấu 22",
+    "nameEn": "Bun Cha variation 22",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 59,
+    "cookMinutes": 13,
+    "servings": 1,
+    "calories": 303,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r073",
+    "name": "Cá kho tộ biến tấu 23",
+    "nameEn": "Caramelized Fish in Clay Pot variation 23",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 17,
+    "cookMinutes": 9,
+    "servings": 3,
+    "calories": 614,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r074",
+    "name": "Gỏi cuốn tôm biến tấu 24",
+    "nameEn": "Shrimp Spring Rolls variation 24",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 51,
+    "cookMinutes": 44,
+    "servings": 3,
+    "calories": 373,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r075",
+    "name": "Mì Quảng biến tấu 25",
+    "nameEn": "Mi Quang Noodles variation 25",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 24,
+    "cookMinutes": 23,
+    "servings": 2,
+    "calories": 267,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r076",
+    "name": "Cơm gà Hội An biến tấu 26",
+    "nameEn": "Hoi An Chicken Rice variation 26",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 56,
+    "cookMinutes": 10,
+    "servings": 4,
+    "calories": 393,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r077",
+    "name": "Bún chả biến tấu 27",
+    "nameEn": "Bun Cha variation 27",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 21,
+    "cookMinutes": 8,
+    "servings": 2,
+    "calories": 278,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r078",
+    "name": "Cá kho tộ biến tấu 28",
+    "nameEn": "Caramelized Fish in Clay Pot variation 28",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 57,
+    "cookMinutes": 20,
+    "servings": 3,
+    "calories": 301,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r079",
+    "name": "Gỏi cuốn tôm biến tấu 29",
+    "nameEn": "Shrimp Spring Rolls variation 29",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 40,
+    "cookMinutes": 15,
+    "servings": 4,
+    "calories": 239,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r080",
+    "name": "Mì Quảng biến tấu 30",
+    "nameEn": "Mi Quang Noodles variation 30",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 37,
+    "cookMinutes": 36,
+    "servings": 1,
+    "calories": 209,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r081",
+    "name": "Cơm gà Hội An biến tấu 31",
+    "nameEn": "Hoi An Chicken Rice variation 31",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 13,
+    "cookMinutes": 9,
+    "servings": 1,
+    "calories": 429,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r082",
+    "name": "Bún chả biến tấu 32",
+    "nameEn": "Bun Cha variation 32",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 57,
+    "cookMinutes": 31,
+    "servings": 3,
+    "calories": 399,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r083",
+    "name": "Cá kho tộ biến tấu 33",
+    "nameEn": "Caramelized Fish in Clay Pot variation 33",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 16,
+    "cookMinutes": 6,
+    "servings": 3,
+    "calories": 357,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r084",
+    "name": "Gỏi cuốn tôm biến tấu 34",
+    "nameEn": "Shrimp Spring Rolls variation 34",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 58,
+    "cookMinutes": 30,
+    "servings": 4,
+    "calories": 586,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r085",
+    "name": "Mì Quảng biến tấu 35",
+    "nameEn": "Mi Quang Noodles variation 35",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 45,
+    "cookMinutes": 29,
+    "servings": 4,
+    "calories": 545,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r086",
+    "name": "Cơm gà Hội An biến tấu 36",
+    "nameEn": "Hoi An Chicken Rice variation 36",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 49,
+    "cookMinutes": 29,
+    "servings": 3,
+    "calories": 561,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r087",
+    "name": "Bún chả biến tấu 37",
+    "nameEn": "Bun Cha variation 37",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 53,
+    "cookMinutes": 10,
+    "servings": 2,
+    "calories": 436,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r088",
+    "name": "Cá kho tộ biến tấu 38",
+    "nameEn": "Caramelized Fish in Clay Pot variation 38",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 10,
+    "cookMinutes": 26,
+    "servings": 4,
+    "calories": 409,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r089",
+    "name": "Gỏi cuốn tôm biến tấu 39",
+    "nameEn": "Shrimp Spring Rolls variation 39",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 47,
+    "cookMinutes": 31,
+    "servings": 4,
+    "calories": 223,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r090",
+    "name": "Mì Quảng biến tấu 40",
+    "nameEn": "Mi Quang Noodles variation 40",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 51,
+    "cookMinutes": 45,
+    "servings": 3,
+    "calories": 411,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r091",
+    "name": "Cơm gà Hội An biến tấu 41",
+    "nameEn": "Hoi An Chicken Rice variation 41",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 26,
+    "cookMinutes": 30,
+    "servings": 4,
+    "calories": 315,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r092",
+    "name": "Bún chả biến tấu 42",
+    "nameEn": "Bun Cha variation 42",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 45,
+    "cookMinutes": 11,
+    "servings": 4,
+    "calories": 577,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r093",
+    "name": "Cá kho tộ biến tấu 43",
+    "nameEn": "Caramelized Fish in Clay Pot variation 43",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 24,
+    "cookMinutes": 5,
+    "servings": 1,
+    "calories": 495,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r094",
+    "name": "Gỏi cuốn tôm biến tấu 44",
+    "nameEn": "Shrimp Spring Rolls variation 44",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 52,
+    "cookMinutes": 8,
+    "servings": 2,
+    "calories": 188,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r095",
+    "name": "Mì Quảng biến tấu 45",
+    "nameEn": "Mi Quang Noodles variation 45",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 40,
+    "cookMinutes": 37,
+    "servings": 1,
+    "calories": 370,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r096",
+    "name": "Cơm gà Hội An biến tấu 46",
+    "nameEn": "Hoi An Chicken Rice variation 46",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 52,
+    "cookMinutes": 28,
+    "servings": 2,
+    "calories": 181,
+    "ingredients": [
+      "Gà 400g",
+      "Gạo 300g",
+      "Rau thơm",
+      "Nước mắm"
+    ],
+    "ingredientsEn": [
+      "Chicken 400g",
+      "Rice 300g",
+      "Fresh herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Luộc gà",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Poach the chicken",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r097",
+    "name": "Bún chả biến tấu 47",
+    "nameEn": "Bun Cha variation 47",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 52,
+    "cookMinutes": 29,
+    "servings": 1,
+    "calories": 482,
+    "ingredients": [
+      "Thịt heo xay",
+      "Bún tươi",
+      "Rau sống",
+      "Nước mắm pha"
+    ],
+    "ingredientsEn": [
+      "Ground pork",
+      "Fresh noodles",
+      "Fresh vegetables",
+      "Dipping sauce"
+    ],
+    "steps": [
+      "Nướng thịt",
+      "Pha nước chấm"
+    ],
+    "stepsEn": [
+      "Grill the pork",
+      "Mix the dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r098",
+    "name": "Cá kho tộ biến tấu 48",
+    "nameEn": "Caramelized Fish in Clay Pot variation 48",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 29,
+    "cookMinutes": 35,
+    "servings": 4,
+    "calories": 608,
+    "ingredients": [
+      "Cá lóc 500g",
+      "Nước dừa",
+      "Ớt",
+      "Hành"
+    ],
+    "ingredientsEn": [
+      "Snakehead fish 500g",
+      "Coconut water",
+      "Chili",
+      "Shallots"
+    ],
+    "steps": [
+      "Kho cá",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Braise the fish",
+      "Serve with rice"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r099",
+    "name": "Gỏi cuốn tôm biến tấu 49",
+    "nameEn": "Shrimp Spring Rolls variation 49",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 55,
+    "cookMinutes": 29,
+    "servings": 4,
+    "calories": 351,
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt",
+      "Rau củ"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Shrimp",
+      "Pork",
+      "Vegetables"
+    ],
+    "steps": [
+      "Cuốn gỏi",
+      "Chấm nước mắm"
+    ],
+    "stepsEn": [
+      "Roll the spring rolls",
+      "Serve with dipping sauce"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r100",
+    "name": "Mì Quảng biến tấu 50",
+    "nameEn": "Mi Quang Noodles variation 50",
+    "category": "lunch",
+    "categoryVi": "Bữa trưa",
+    "emoji": "🍱",
+    "prepMinutes": 36,
+    "cookMinutes": 40,
+    "servings": 2,
+    "calories": 595,
+    "ingredients": [
+      "Mì Quảng",
+      "Tôm",
+      "Thịt",
+      "Rau sống"
+    ],
+    "ingredientsEn": [
+      "Quang noodles",
+      "Shrimp",
+      "Pork",
+      "Fresh vegetables"
+    ],
+    "steps": [
+      "Nấu nước dùng",
+      "Trộn mì"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Toss the noodles"
+    ],
+    "tags": [
+      "lunch",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r101",
+    "name": "Lẩu thái",
+    "nameEn": "Thai Hot Pot",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 12,
+    "cookMinutes": 37,
+    "servings": 2,
+    "calories": 305,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r102",
+    "name": "Cơm rang dưa bò",
+    "nameEn": "Beef Fried Rice with Pickles",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 35,
+    "cookMinutes": 42,
+    "servings": 1,
+    "calories": 411,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r103",
+    "name": "Canh chua cá",
+    "nameEn": "Sour Fish Soup",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 36,
+    "cookMinutes": 45,
+    "servings": 2,
+    "calories": 477,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r104",
+    "name": "Bò lúc lắc",
+    "nameEn": "Shaking Beef",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 30,
+    "cookMinutes": 31,
+    "servings": 4,
+    "calories": 487,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r105",
+    "name": "Bún bò Nam Bộ",
+    "nameEn": "Southern Beef Noodle Salad",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 21,
+    "cookMinutes": 16,
+    "servings": 4,
+    "calories": 483,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r106",
+    "name": "Lẩu thái biến tấu 6",
+    "nameEn": "Thai Hot Pot variation 6",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 22,
+    "cookMinutes": 13,
+    "servings": 2,
+    "calories": 522,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r107",
+    "name": "Cơm rang dưa bò biến tấu 7",
+    "nameEn": "Beef Fried Rice with Pickles variation 7",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 60,
+    "cookMinutes": 33,
+    "servings": 3,
+    "calories": 585,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r108",
+    "name": "Canh chua cá biến tấu 8",
+    "nameEn": "Sour Fish Soup variation 8",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 44,
+    "cookMinutes": 7,
+    "servings": 3,
+    "calories": 588,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r109",
+    "name": "Bò lúc lắc biến tấu 9",
+    "nameEn": "Shaking Beef variation 9",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 55,
+    "cookMinutes": 14,
+    "servings": 3,
+    "calories": 580,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r110",
+    "name": "Bún bò Nam Bộ biến tấu 10",
+    "nameEn": "Southern Beef Noodle Salad variation 10",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 19,
+    "cookMinutes": 34,
+    "servings": 4,
+    "calories": 516,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r111",
+    "name": "Lẩu thái biến tấu 11",
+    "nameEn": "Thai Hot Pot variation 11",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 42,
+    "cookMinutes": 18,
+    "servings": 1,
+    "calories": 250,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r112",
+    "name": "Cơm rang dưa bò biến tấu 12",
+    "nameEn": "Beef Fried Rice with Pickles variation 12",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 19,
+    "cookMinutes": 6,
+    "servings": 2,
+    "calories": 229,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r113",
+    "name": "Canh chua cá biến tấu 13",
+    "nameEn": "Sour Fish Soup variation 13",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 34,
+    "cookMinutes": 9,
+    "servings": 1,
+    "calories": 257,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r114",
+    "name": "Bò lúc lắc biến tấu 14",
+    "nameEn": "Shaking Beef variation 14",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 18,
+    "cookMinutes": 20,
+    "servings": 1,
+    "calories": 265,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r115",
+    "name": "Bún bò Nam Bộ biến tấu 15",
+    "nameEn": "Southern Beef Noodle Salad variation 15",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 30,
+    "cookMinutes": 33,
+    "servings": 3,
+    "calories": 236,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r116",
+    "name": "Lẩu thái biến tấu 16",
+    "nameEn": "Thai Hot Pot variation 16",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 44,
+    "cookMinutes": 9,
+    "servings": 3,
+    "calories": 604,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r117",
+    "name": "Cơm rang dưa bò biến tấu 17",
+    "nameEn": "Beef Fried Rice with Pickles variation 17",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 55,
+    "cookMinutes": 33,
+    "servings": 1,
+    "calories": 648,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r118",
+    "name": "Canh chua cá biến tấu 18",
+    "nameEn": "Sour Fish Soup variation 18",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 37,
+    "cookMinutes": 25,
+    "servings": 2,
+    "calories": 637,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r119",
+    "name": "Bò lúc lắc biến tấu 19",
+    "nameEn": "Shaking Beef variation 19",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 15,
+    "cookMinutes": 17,
+    "servings": 2,
+    "calories": 184,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r120",
+    "name": "Bún bò Nam Bộ biến tấu 20",
+    "nameEn": "Southern Beef Noodle Salad variation 20",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 49,
+    "cookMinutes": 8,
+    "servings": 1,
+    "calories": 454,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r121",
+    "name": "Lẩu thái biến tấu 21",
+    "nameEn": "Thai Hot Pot variation 21",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 24,
+    "cookMinutes": 43,
+    "servings": 3,
+    "calories": 561,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r122",
+    "name": "Cơm rang dưa bò biến tấu 22",
+    "nameEn": "Beef Fried Rice with Pickles variation 22",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 13,
+    "cookMinutes": 23,
+    "servings": 1,
+    "calories": 400,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r123",
+    "name": "Canh chua cá biến tấu 23",
+    "nameEn": "Sour Fish Soup variation 23",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 28,
+    "cookMinutes": 34,
+    "servings": 2,
+    "calories": 439,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r124",
+    "name": "Bò lúc lắc biến tấu 24",
+    "nameEn": "Shaking Beef variation 24",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 54,
+    "cookMinutes": 44,
+    "servings": 4,
+    "calories": 326,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r125",
+    "name": "Bún bò Nam Bộ biến tấu 25",
+    "nameEn": "Southern Beef Noodle Salad variation 25",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 43,
+    "cookMinutes": 41,
+    "servings": 3,
+    "calories": 245,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r126",
+    "name": "Lẩu thái biến tấu 26",
+    "nameEn": "Thai Hot Pot variation 26",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 51,
+    "cookMinutes": 37,
+    "servings": 2,
+    "calories": 557,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r127",
+    "name": "Cơm rang dưa bò biến tấu 27",
+    "nameEn": "Beef Fried Rice with Pickles variation 27",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 11,
+    "cookMinutes": 13,
+    "servings": 1,
+    "calories": 487,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r128",
+    "name": "Canh chua cá biến tấu 28",
+    "nameEn": "Sour Fish Soup variation 28",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 58,
+    "cookMinutes": 12,
+    "servings": 4,
+    "calories": 317,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r129",
+    "name": "Bò lúc lắc biến tấu 29",
+    "nameEn": "Shaking Beef variation 29",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 21,
+    "cookMinutes": 23,
+    "servings": 2,
+    "calories": 190,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r130",
+    "name": "Bún bò Nam Bộ biến tấu 30",
+    "nameEn": "Southern Beef Noodle Salad variation 30",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 22,
+    "cookMinutes": 20,
+    "servings": 1,
+    "calories": 295,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r131",
+    "name": "Lẩu thái biến tấu 31",
+    "nameEn": "Thai Hot Pot variation 31",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 41,
+    "cookMinutes": 41,
+    "servings": 3,
+    "calories": 568,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r132",
+    "name": "Cơm rang dưa bò biến tấu 32",
+    "nameEn": "Beef Fried Rice with Pickles variation 32",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 53,
+    "cookMinutes": 27,
+    "servings": 2,
+    "calories": 539,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r133",
+    "name": "Canh chua cá biến tấu 33",
+    "nameEn": "Sour Fish Soup variation 33",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 18,
+    "cookMinutes": 29,
+    "servings": 4,
+    "calories": 346,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r134",
+    "name": "Bò lúc lắc biến tấu 34",
+    "nameEn": "Shaking Beef variation 34",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 12,
+    "cookMinutes": 10,
+    "servings": 2,
+    "calories": 468,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r135",
+    "name": "Bún bò Nam Bộ biến tấu 35",
+    "nameEn": "Southern Beef Noodle Salad variation 35",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 28,
+    "cookMinutes": 20,
+    "servings": 4,
+    "calories": 202,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r136",
+    "name": "Lẩu thái biến tấu 36",
+    "nameEn": "Thai Hot Pot variation 36",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 59,
+    "cookMinutes": 30,
+    "servings": 1,
+    "calories": 459,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r137",
+    "name": "Cơm rang dưa bò biến tấu 37",
+    "nameEn": "Beef Fried Rice with Pickles variation 37",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 13,
+    "cookMinutes": 22,
+    "servings": 4,
+    "calories": 269,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r138",
+    "name": "Canh chua cá biến tấu 38",
+    "nameEn": "Sour Fish Soup variation 38",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 20,
+    "cookMinutes": 32,
+    "servings": 1,
+    "calories": 377,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r139",
+    "name": "Bò lúc lắc biến tấu 39",
+    "nameEn": "Shaking Beef variation 39",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 44,
+    "cookMinutes": 19,
+    "servings": 3,
+    "calories": 375,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r140",
+    "name": "Bún bò Nam Bộ biến tấu 40",
+    "nameEn": "Southern Beef Noodle Salad variation 40",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 12,
+    "cookMinutes": 39,
+    "servings": 4,
+    "calories": 355,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r141",
+    "name": "Lẩu thái biến tấu 41",
+    "nameEn": "Thai Hot Pot variation 41",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 11,
+    "cookMinutes": 21,
+    "servings": 3,
+    "calories": 339,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r142",
+    "name": "Cơm rang dưa bò biến tấu 42",
+    "nameEn": "Beef Fried Rice with Pickles variation 42",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 43,
+    "cookMinutes": 43,
+    "servings": 4,
+    "calories": 343,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r143",
+    "name": "Canh chua cá biến tấu 43",
+    "nameEn": "Sour Fish Soup variation 43",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 23,
+    "cookMinutes": 28,
+    "servings": 2,
+    "calories": 427,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r144",
+    "name": "Bò lúc lắc biến tấu 44",
+    "nameEn": "Shaking Beef variation 44",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 17,
+    "cookMinutes": 19,
+    "servings": 1,
+    "calories": 614,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r145",
+    "name": "Bún bò Nam Bộ biến tấu 45",
+    "nameEn": "Southern Beef Noodle Salad variation 45",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 48,
+    "cookMinutes": 15,
+    "servings": 3,
+    "calories": 456,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r146",
+    "name": "Lẩu thái biến tấu 46",
+    "nameEn": "Thai Hot Pot variation 46",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "servings": 2,
+    "calories": 348,
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Rau tươi",
+      "Nước lẩu"
+    ],
+    "ingredientsEn": [
+      "Shrimp",
+      "Squid",
+      "Fresh vegetables",
+      "Hot pot broth"
+    ],
+    "steps": [
+      "Nấu nước lẩu",
+      "Nhúng rau"
+    ],
+    "stepsEn": [
+      "Prepare the broth",
+      "Cook ingredients in the pot"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r147",
+    "name": "Cơm rang dưa bò biến tấu 47",
+    "nameEn": "Beef Fried Rice with Pickles variation 47",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 28,
+    "cookMinutes": 30,
+    "servings": 3,
+    "calories": 379,
+    "ingredients": [
+      "Gạo",
+      "Thịt bò",
+      "Dưa leo",
+      "Trứng"
+    ],
+    "ingredientsEn": [
+      "Rice",
+      "Beef",
+      "Pickles",
+      "Egg"
+    ],
+    "steps": [
+      "Xào cơm",
+      "Thêm trứng"
+    ],
+    "stepsEn": [
+      "Stir-fry the rice",
+      "Add the egg"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r148",
+    "name": "Canh chua cá biến tấu 48",
+    "nameEn": "Sour Fish Soup variation 48",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 38,
+    "cookMinutes": 32,
+    "servings": 2,
+    "calories": 412,
+    "ingredients": [
+      "Cá",
+      "Dứa",
+      "Cà chua",
+      "Rau ngò"
+    ],
+    "ingredientsEn": [
+      "Fish",
+      "Pineapple",
+      "Tomatoes",
+      "Cilantro"
+    ],
+    "steps": [
+      "Nấu canh chua",
+      "Ăn kèm cơm"
+    ],
+    "stepsEn": [
+      "Simmer the sour soup",
+      "Serve with rice"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r149",
+    "name": "Bò lúc lắc biến tấu 49",
+    "nameEn": "Shaking Beef variation 49",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 30,
+    "cookMinutes": 22,
+    "servings": 1,
+    "calories": 264,
+    "ingredients": [
+      "Thịt bò 300g",
+      "Salad",
+      "Khoai tây chiên"
+    ],
+    "ingredientsEn": [
+      "Beef 300g",
+      "Salad",
+      "French fries"
+    ],
+    "steps": [
+      "Chiên bò",
+      "Trang trí"
+    ],
+    "stepsEn": [
+      "Sear the beef",
+      "Plate and serve"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r150",
+    "name": "Bún bò Nam Bộ biến tấu 50",
+    "nameEn": "Southern Beef Noodle Salad variation 50",
+    "category": "dinner",
+    "categoryVi": "Bữa tối",
+    "emoji": "🍲",
+    "prepMinutes": 32,
+    "cookMinutes": 39,
+    "servings": 4,
+    "calories": 492,
+    "ingredients": [
+      "Bún",
+      "Thịt bò",
+      "Rau thơm",
+      "Đậu phộng"
+    ],
+    "ingredientsEn": [
+      "Noodles",
+      "Beef",
+      "Fresh herbs",
+      "Peanuts"
+    ],
+    "steps": [
+      "Trộn bún",
+      "Rang thịt"
+    ],
+    "stepsEn": [
+      "Toss the noodles",
+      "Sauté the beef"
+    ],
+    "tags": [
+      "dinner",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r151",
+    "name": "Chè đậu xanh",
+    "nameEn": "Mung Bean Sweet Soup",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 16,
+    "cookMinutes": 37,
+    "servings": 4,
+    "calories": 627,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r152",
+    "name": "Bánh flan",
+    "nameEn": "Caramel Flan",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 55,
+    "cookMinutes": 28,
+    "servings": 3,
+    "calories": 526,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r153",
+    "name": "Smoothie xoài",
+    "nameEn": "Mango Smoothie",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 38,
+    "cookMinutes": 45,
+    "servings": 2,
+    "calories": 505,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r154",
+    "name": "Bánh tráng trộn",
+    "nameEn": "Rice Paper Salad",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 28,
+    "cookMinutes": 31,
+    "servings": 2,
+    "calories": 399,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r155",
+    "name": "Kem chuối",
+    "nameEn": "Banana Ice Cream",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 16,
+    "cookMinutes": 23,
+    "servings": 1,
+    "calories": 271,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r156",
+    "name": "Chè đậu xanh biến tấu 6",
+    "nameEn": "Mung Bean Sweet Soup variation 6",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 35,
+    "cookMinutes": 25,
+    "servings": 2,
+    "calories": 389,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r157",
+    "name": "Bánh flan biến tấu 7",
+    "nameEn": "Caramel Flan variation 7",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 40,
+    "cookMinutes": 42,
+    "servings": 2,
+    "calories": 213,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r158",
+    "name": "Smoothie xoài biến tấu 8",
+    "nameEn": "Mango Smoothie variation 8",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 16,
+    "cookMinutes": 33,
+    "servings": 3,
+    "calories": 304,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r159",
+    "name": "Bánh tráng trộn biến tấu 9",
+    "nameEn": "Rice Paper Salad variation 9",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 53,
+    "cookMinutes": 40,
+    "servings": 2,
+    "calories": 202,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r160",
+    "name": "Kem chuối biến tấu 10",
+    "nameEn": "Banana Ice Cream variation 10",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 23,
+    "cookMinutes": 22,
+    "servings": 3,
+    "calories": 538,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r161",
+    "name": "Chè đậu xanh biến tấu 11",
+    "nameEn": "Mung Bean Sweet Soup variation 11",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 45,
+    "cookMinutes": 7,
+    "servings": 3,
+    "calories": 515,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r162",
+    "name": "Bánh flan biến tấu 12",
+    "nameEn": "Caramel Flan variation 12",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 57,
+    "cookMinutes": 9,
+    "servings": 4,
+    "calories": 601,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r163",
+    "name": "Smoothie xoài biến tấu 13",
+    "nameEn": "Mango Smoothie variation 13",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 48,
+    "cookMinutes": 13,
+    "servings": 4,
+    "calories": 551,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r164",
+    "name": "Bánh tráng trộn biến tấu 14",
+    "nameEn": "Rice Paper Salad variation 14",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 22,
+    "cookMinutes": 20,
+    "servings": 1,
+    "calories": 246,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r165",
+    "name": "Kem chuối biến tấu 15",
+    "nameEn": "Banana Ice Cream variation 15",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 23,
+    "cookMinutes": 45,
+    "servings": 2,
+    "calories": 378,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r166",
+    "name": "Chè đậu xanh biến tấu 16",
+    "nameEn": "Mung Bean Sweet Soup variation 16",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 22,
+    "cookMinutes": 33,
+    "servings": 2,
+    "calories": 376,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r167",
+    "name": "Bánh flan biến tấu 17",
+    "nameEn": "Caramel Flan variation 17",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 37,
+    "cookMinutes": 37,
+    "servings": 1,
+    "calories": 446,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r168",
+    "name": "Smoothie xoài biến tấu 18",
+    "nameEn": "Mango Smoothie variation 18",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 25,
+    "cookMinutes": 24,
+    "servings": 1,
+    "calories": 293,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r169",
+    "name": "Bánh tráng trộn biến tấu 19",
+    "nameEn": "Rice Paper Salad variation 19",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 16,
+    "cookMinutes": 41,
+    "servings": 1,
+    "calories": 452,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r170",
+    "name": "Kem chuối biến tấu 20",
+    "nameEn": "Banana Ice Cream variation 20",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 21,
+    "cookMinutes": 43,
+    "servings": 1,
+    "calories": 634,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r171",
+    "name": "Chè đậu xanh biến tấu 21",
+    "nameEn": "Mung Bean Sweet Soup variation 21",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 42,
+    "cookMinutes": 8,
+    "servings": 4,
+    "calories": 480,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r172",
+    "name": "Bánh flan biến tấu 22",
+    "nameEn": "Caramel Flan variation 22",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 50,
+    "cookMinutes": 13,
+    "servings": 2,
+    "calories": 237,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r173",
+    "name": "Smoothie xoài biến tấu 23",
+    "nameEn": "Mango Smoothie variation 23",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 30,
+    "cookMinutes": 12,
+    "servings": 2,
+    "calories": 305,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r174",
+    "name": "Bánh tráng trộn biến tấu 24",
+    "nameEn": "Rice Paper Salad variation 24",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 20,
+    "cookMinutes": 14,
+    "servings": 1,
+    "calories": 489,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r175",
+    "name": "Kem chuối biến tấu 25",
+    "nameEn": "Banana Ice Cream variation 25",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 19,
+    "cookMinutes": 41,
+    "servings": 1,
+    "calories": 566,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r176",
+    "name": "Chè đậu xanh biến tấu 26",
+    "nameEn": "Mung Bean Sweet Soup variation 26",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 15,
+    "cookMinutes": 14,
+    "servings": 4,
+    "calories": 586,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r177",
+    "name": "Bánh flan biến tấu 27",
+    "nameEn": "Caramel Flan variation 27",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 19,
+    "cookMinutes": 15,
+    "servings": 1,
+    "calories": 402,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r178",
+    "name": "Smoothie xoài biến tấu 28",
+    "nameEn": "Mango Smoothie variation 28",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 34,
+    "cookMinutes": 40,
+    "servings": 1,
+    "calories": 267,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r179",
+    "name": "Bánh tráng trộn biến tấu 29",
+    "nameEn": "Rice Paper Salad variation 29",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 17,
+    "cookMinutes": 39,
+    "servings": 2,
+    "calories": 407,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r180",
+    "name": "Kem chuối biến tấu 30",
+    "nameEn": "Banana Ice Cream variation 30",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 43,
+    "cookMinutes": 18,
+    "servings": 4,
+    "calories": 422,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r181",
+    "name": "Chè đậu xanh biến tấu 31",
+    "nameEn": "Mung Bean Sweet Soup variation 31",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 57,
+    "cookMinutes": 42,
+    "servings": 4,
+    "calories": 214,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r182",
+    "name": "Bánh flan biến tấu 32",
+    "nameEn": "Caramel Flan variation 32",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 52,
+    "cookMinutes": 15,
+    "servings": 2,
+    "calories": 312,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r183",
+    "name": "Smoothie xoài biến tấu 33",
+    "nameEn": "Mango Smoothie variation 33",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 20,
+    "cookMinutes": 31,
+    "servings": 3,
+    "calories": 471,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r184",
+    "name": "Bánh tráng trộn biến tấu 34",
+    "nameEn": "Rice Paper Salad variation 34",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 36,
+    "cookMinutes": 44,
+    "servings": 2,
+    "calories": 496,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r185",
+    "name": "Kem chuối biến tấu 35",
+    "nameEn": "Banana Ice Cream variation 35",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 20,
+    "cookMinutes": 8,
+    "servings": 4,
+    "calories": 414,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r186",
+    "name": "Chè đậu xanh biến tấu 36",
+    "nameEn": "Mung Bean Sweet Soup variation 36",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 16,
+    "cookMinutes": 5,
+    "servings": 1,
+    "calories": 459,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r187",
+    "name": "Bánh flan biến tấu 37",
+    "nameEn": "Caramel Flan variation 37",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 46,
+    "cookMinutes": 44,
+    "servings": 1,
+    "calories": 461,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r188",
+    "name": "Smoothie xoài biến tấu 38",
+    "nameEn": "Mango Smoothie variation 38",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 53,
+    "cookMinutes": 42,
+    "servings": 3,
+    "calories": 629,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r189",
+    "name": "Bánh tráng trộn biến tấu 39",
+    "nameEn": "Rice Paper Salad variation 39",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 23,
+    "cookMinutes": 25,
+    "servings": 3,
+    "calories": 627,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r190",
+    "name": "Kem chuối biến tấu 40",
+    "nameEn": "Banana Ice Cream variation 40",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 27,
+    "cookMinutes": 11,
+    "servings": 2,
+    "calories": 405,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r191",
+    "name": "Chè đậu xanh biến tấu 41",
+    "nameEn": "Mung Bean Sweet Soup variation 41",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 53,
+    "cookMinutes": 45,
+    "servings": 1,
+    "calories": 260,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r192",
+    "name": "Bánh flan biến tấu 42",
+    "nameEn": "Caramel Flan variation 42",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 31,
+    "cookMinutes": 33,
+    "servings": 2,
+    "calories": 565,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r193",
+    "name": "Smoothie xoài biến tấu 43",
+    "nameEn": "Mango Smoothie variation 43",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 46,
+    "cookMinutes": 26,
+    "servings": 2,
+    "calories": 401,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r194",
+    "name": "Bánh tráng trộn biến tấu 44",
+    "nameEn": "Rice Paper Salad variation 44",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "servings": 3,
+    "calories": 270,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r195",
+    "name": "Kem chuối biến tấu 45",
+    "nameEn": "Banana Ice Cream variation 45",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 55,
+    "cookMinutes": 13,
+    "servings": 3,
+    "calories": 510,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r196",
+    "name": "Chè đậu xanh biến tấu 46",
+    "nameEn": "Mung Bean Sweet Soup variation 46",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 43,
+    "cookMinutes": 35,
+    "servings": 3,
+    "calories": 585,
+    "ingredients": [
+      "Đậu xanh",
+      "Đường",
+      "Nước cốt dừa"
+    ],
+    "ingredientsEn": [
+      "Mung beans",
+      "Sugar",
+      "Coconut cream"
+    ],
+    "steps": [
+      "Nấu chè",
+      "Làm mát"
+    ],
+    "stepsEn": [
+      "Cook the sweet soup",
+      "Chill before serving"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r197",
+    "name": "Bánh flan biến tấu 47",
+    "nameEn": "Caramel Flan variation 47",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 49,
+    "cookMinutes": 31,
+    "servings": 4,
+    "calories": 220,
+    "ingredients": [
+      "Trứng",
+      "Sữa",
+      "Đường caramel"
+    ],
+    "ingredientsEn": [
+      "Eggs",
+      "Milk",
+      "Caramel sugar"
+    ],
+    "steps": [
+      "Hấp flan",
+      "Làm lạnh"
+    ],
+    "stepsEn": [
+      "Steam the flan",
+      "Refrigerate"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r198",
+    "name": "Smoothie xoài biến tấu 48",
+    "nameEn": "Mango Smoothie variation 48",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 12,
+    "cookMinutes": 8,
+    "servings": 2,
+    "calories": 467,
+    "ingredients": [
+      "Xoài",
+      "Sữa tươi",
+      "Đá"
+    ],
+    "ingredientsEn": [
+      "Mango",
+      "Milk",
+      "Ice"
+    ],
+    "steps": [
+      "Xay sinh tố",
+      "Dùng ngay"
+    ],
+    "stepsEn": [
+      "Blend the smoothie",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r199",
+    "name": "Bánh tráng trộn biến tấu 49",
+    "nameEn": "Rice Paper Salad variation 49",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 28,
+    "cookMinutes": 13,
+    "servings": 1,
+    "calories": 405,
+    "ingredients": [
+      "Bánh tráng",
+      "Trứng cút",
+      "Rau răm"
+    ],
+    "ingredientsEn": [
+      "Rice paper",
+      "Quail eggs",
+      "Vietnamese coriander"
+    ],
+    "steps": [
+      "Trộn đều",
+      "Ăn ngay"
+    ],
+    "stepsEn": [
+      "Mix well",
+      "Serve immediately"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  },
+  {
+    "id": "r200",
+    "name": "Kem chuối biến tấu 50",
+    "nameEn": "Banana Ice Cream variation 50",
+    "category": "snack",
+    "categoryVi": "Ăn vặt",
+    "emoji": "🧁",
+    "prepMinutes": 38,
+    "cookMinutes": 21,
+    "servings": 2,
+    "calories": 497,
+    "ingredients": [
+      "Chuối",
+      "Sữa tươi",
+      "Đường"
+    ],
+    "ingredientsEn": [
+      "Banana",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Xay kem",
+      "Đông lạnh"
+    ],
+    "stepsEn": [
+      "Blend the mixture",
+      "Freeze until set"
+    ],
+    "tags": [
+      "snack",
+      "vietnamese",
+      "offline"
+    ]
+  }
+]
